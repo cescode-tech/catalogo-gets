@@ -181,7 +181,7 @@
             <h1>🛡️ GETS AMPARADOS</h1>
             <p class="subtitle" id="subtitulo">Catálogo de Financiamiento</p>
             <div class="stats">
-                <span id="productCount">Total: 44 productos</span>
+                <span id="productCount">Total: 60 productos</span>
             </div>
         </div>
 
@@ -193,6 +193,12 @@
         </div>
 
         
+        <div class="category-tabs">
+            <button class="tab-btn active" data-category="all">Todas</button>
+            <button class="tab-btn" data-category="iPhone / iPad">iPhone / iPad</button>
+            <button class="tab-btn" data-category="Androide">Androide</button>
+        </div>
+
         <div class="toggle-view">
             <button class="view-btn" id="gridViewBtn">📱 Tarjetas</button>
             <button class="view-btn active" id="tableViewBtn">📊 Tabla</button>
@@ -208,7 +214,7 @@
 
     <script>
         const dataCatalogo = {
-        "Amparados iPhone": {
+        "iPhone / iPad": {
                 "quincenas": 16,
                 "tipo": "sin_inicial",
                 "beneficios": [],
@@ -834,6 +840,253 @@
                                         "Cámara": "Triple 48 MP · 12 MP frontal",
                                         "Sistema": "iOS"
                                 }
+                        },
+                        {
+                                "nombre": "iPhone 18 Pro 256GB",
+                                "monto": 2600000,
+                                "cuota": 270488,
+                                "quincenas": 16,
+                                "grupo": "Nuevos",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.3\" Super Retina XDR · ProMotion 120 Hz · 3.000 nits",
+                                        "Chip": "Apple A20 (2 nm)",
+                                        "Batería": "4.288 mAh",
+                                        "Cámara": "Triple 48 MP · 48 MP frontal · video 4K 120 fps",
+                                        "Sistema": "iOS"
+                                }
+                        }
+                ]
+        },
+        "Androide": {
+                "quincenas": 16,
+                "tipo": "sin_inicial",
+                "beneficios": [],
+                "productos": [
+                        {
+                                "nombre": "Xiaomi Redmi Note 15 Pro 256GB/8RAM",
+                                "monto": 500000,
+                                "cuota": 65142,
+                                "quincenas": 16,
+                                "grupo": "Xiaomi",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.77\" AMOLED FHD+ · 120 Hz · 3.200 nits",
+                                        "Procesador": "MediaTek Helio G200-Ultra (6 nm)",
+                                        "Batería": "6.500 mAh · carga 45W",
+                                        "Cámara": "200 MP con OIS + 8 MP UW · 32 MP frontal",
+                                        "Sistema": "HyperOS 2 · IP65"
+                                }
+                        },
+                        {
+                                "nombre": "Xiaomi Redmi Note 15 Pro 5G 256GB/8RAM",
+                                "monto": 600000,
+                                "cuota": 74920,
+                                "quincenas": 16,
+                                "grupo": "Xiaomi",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.83\" AMOLED 1.5K · 120 Hz · 3.200 nits · Gorilla Glass Victus 2",
+                                        "Procesador": "MediaTek Dimensity 7400-Ultra (4 nm)",
+                                        "Batería": "6.580 mAh · carga turbo 45W",
+                                        "Cámara": "200 MP con OIS + 8 MP UW · 20 MP frontal",
+                                        "Sistema": "HyperOS 2 · IP68/IP69"
+                                }
+                        },
+                        {
+                                "nombre": "Xiaomi Redmi Note 17 Pro 5G 256GB/6RAM",
+                                "monto": 600000,
+                                "cuota": 74920,
+                                "quincenas": 16,
+                                "grupo": "Xiaomi",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.83\" AMOLED 1.5K · 120 Hz · 3.500 nits",
+                                        "Procesador": "Snapdragon 6s Gen 4 (4 nm)",
+                                        "Batería": "8.340 mAh · carga 67W",
+                                        "Cámara": "50 MP con OIS + 8 MP UW · 16 MP frontal",
+                                        "Sistema": "HyperOS"
+                                }
+                        },
+                        {
+                                "nombre": "Xiaomi Redmi Note 15 Pro 5G 512GB/8RAM",
+                                "monto": 700000,
+                                "cuota": 84699,
+                                "quincenas": 16,
+                                "grupo": "Xiaomi",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.83\" AMOLED 1.5K · 120 Hz · 3.200 nits · Gorilla Glass Victus 2",
+                                        "Procesador": "MediaTek Dimensity 7400-Ultra (4 nm)",
+                                        "Batería": "6.580 mAh · carga turbo 45W",
+                                        "Cámara": "200 MP con OIS + 8 MP UW · 20 MP frontal",
+                                        "Sistema": "HyperOS 2 · IP68/IP69"
+                                }
+                        },
+                        {
+                                "nombre": "Xiaomi Redmi Note 15 Pro+ 512GB/12RAM",
+                                "monto": 1000000,
+                                "cuota": 114034,
+                                "quincenas": 16,
+                                "grupo": "Xiaomi",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.83\" CrystalRes AMOLED 1.5K · 120 Hz · 3.200 nits · Gorilla Glass Victus 2",
+                                        "Procesador": "Snapdragon 7s Gen 4 (4 nm)",
+                                        "Batería": "6.500 mAh · HyperCharge 100W",
+                                        "Cámara": "200 MP con OIS + 8 MP UW · 32 MP frontal",
+                                        "Sistema": "HyperOS 2 · IP68"
+                                }
+                        },
+                        {
+                                "nombre": "Samsung Galaxy A37 5G 128GB/6RAM",
+                                "monto": 500000,
+                                "cuota": 65142,
+                                "quincenas": 16,
+                                "grupo": "Samsung",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.7\" Super AMOLED FHD+ · 120 Hz",
+                                        "Procesador": "Exynos 1480 octa-core",
+                                        "Batería": "5.000 mAh · carga 45W",
+                                        "Cámara": "50 MP con OIS + 8 MP + 5 MP · 12 MP frontal",
+                                        "Sistema": "One UI (Android)"
+                                }
+                        },
+                        {
+                                "nombre": "Samsung Galaxy A37 5G 256GB/8RAM",
+                                "monto": 600000,
+                                "cuota": 74920,
+                                "quincenas": 16,
+                                "grupo": "Samsung",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.7\" Super AMOLED FHD+ · 120 Hz",
+                                        "Procesador": "Exynos 1480 octa-core",
+                                        "Batería": "5.000 mAh · carga 45W",
+                                        "Cámara": "50 MP con OIS + 8 MP + 5 MP · 12 MP frontal",
+                                        "Sistema": "One UI (Android)"
+                                }
+                        },
+                        {
+                                "nombre": "Samsung Galaxy S25 Ultra 512GB/12RAM",
+                                "monto": 1800000,
+                                "cuota": 192261,
+                                "quincenas": 16,
+                                "grupo": "Samsung",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.9\" Dynamic AMOLED 2X QHD+ · 120 Hz",
+                                        "Procesador": "Snapdragon 8 Elite for Galaxy",
+                                        "Batería": "5.000 mAh · carga 45W",
+                                        "Cámara": "200 MP + ultra gran angular + 2 teleobjetivos",
+                                        "Sistema": "One UI (Android)"
+                                }
+                        },
+                        {
+                                "nombre": "Samsung Galaxy S26 Ultra 512GB/12RAM",
+                                "monto": 2000000,
+                                "cuota": 211818,
+                                "quincenas": 16,
+                                "grupo": "Samsung",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.9\" · Gorilla Armor 2 · Privacy Display",
+                                        "Procesador": "Snapdragon 8 Elite Gen 5",
+                                        "Batería": "5.000 mAh · 31 h de video · Super Fast Charging 3.0",
+                                        "Cámara": "200 MP principal",
+                                        "Sistema": "One UI (Android)"
+                                }
+                        },
+                        {
+                                "nombre": "Tecno Spark 50 5G 256GB/4RAM",
+                                "monto": 500000,
+                                "cuota": 65142,
+                                "quincenas": 16,
+                                "grupo": "Tecno",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.78\" IPS HD+ · 120 Hz",
+                                        "Procesador": "MediaTek Dimensity 6400 Ultimate · 5G",
+                                        "Batería": "6.500 mAh · carga 45W",
+                                        "Cámara": "50 MP principal · 8 MP frontal",
+                                        "Sistema": "HiOS (Android 16)"
+                                }
+                        },
+                        {
+                                "nombre": "Infinix Note Edge 5G 256GB/8RAM",
+                                "monto": 600000,
+                                "cuota": 74920,
+                                "quincenas": 16,
+                                "grupo": "Infinix",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.78\" AMOLED FHD+ · 120 Hz · 4.500 nits",
+                                        "Procesador": "MediaTek Dimensity 7100 5G",
+                                        "Batería": "6.500 mAh · carga 45W",
+                                        "Cámara": "50 MP principal · 13 MP frontal",
+                                        "Sistema": "XOS (Android)"
+                                }
+                        },
+                        {
+                                "nombre": "Infinix Note 60 5G 256GB/8RAM",
+                                "monto": 700000,
+                                "cuota": 84699,
+                                "quincenas": 16,
+                                "grupo": "Infinix",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.78\" AMOLED 1.5K · 144 Hz",
+                                        "Procesador": "MediaTek Dimensity 7400 · 5G",
+                                        "Batería": "6.500 mAh",
+                                        "Cámara": "50 MP principal · 13 MP frontal",
+                                        "Sistema": "XOS (Android)"
+                                }
+                        },
+                        {
+                                "nombre": "Infinix Note 60 Pro 5G 256GB/8RAM",
+                                "monto": 800000,
+                                "cuota": 94477,
+                                "quincenas": 16,
+                                "grupo": "Infinix",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.78\" AMOLED 1.5K · 144 Hz · Gorilla Glass 7i",
+                                        "Procesador": "Snapdragon 7s Gen 4 · 5G",
+                                        "Batería": "6.500 mAh · carga 90W",
+                                        "Cámara": "50 MP + 8 MP UW · 13 MP frontal",
+                                        "Sistema": "XOS (Android)"
+                                }
+                        },
+                        {
+                                "nombre": "Infinix GT 50 Pro 256GB/12+12RAM",
+                                "monto": 1300000,
+                                "cuota": 143369,
+                                "quincenas": 16,
+                                "grupo": "Infinix",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.78\" AMOLED 1.5K · 144 Hz",
+                                        "Procesador": "MediaTek Dimensity 8400 Ultimate",
+                                        "Batería": "6.500 mAh · carga 45W · inalámbrica 30W",
+                                        "Cámara": "50 MP con OIS + 8 MP UW · 13 MP frontal",
+                                        "Sistema": "XOS (Android) · IP64"
+                                }
+                        },
+                        {
+                                "nombre": "Oppo A6 Pro 256GB/8RAM",
+                                "monto": 900000,
+                                "cuota": 104256,
+                                "quincenas": 16,
+                                "grupo": "Oppo",
+                                "estado": "Nuevo",
+                                "specs": {
+                                        "Pantalla": "6.57\" AMOLED · 120 Hz · 1.400 nits",
+                                        "Procesador": "MediaTek Dimensity 6300 · 5G",
+                                        "Batería": "7.000 mAh · SUPERVOOC 80W",
+                                        "Cámara": "50 MP + 2 MP · 32 MP frontal",
+                                        "Sistema": "ColorOS · IP69"
+                                }
                         }
                 ]
         }
@@ -861,7 +1114,7 @@
             const g = {};
             products.forEach(p => { const k = grupoDe(p); (g[k] = g[k] || []).push(p); });
             Object.values(g).forEach(arr => arr.sort((a, b) => valorBase(a) - valorBase(b)));
-            const orden = ['Exhibición', 'Nuevos'];
+            const orden = ["Nuevos", "Exhibición", "Xiaomi", "Samsung", "Tecno", "Infinix", "Oppo"];
             return Object.keys(g)
                 .sort((a, b) => (prioridadGrupo(a) - prioridadGrupo(b)) || (orden.indexOf(a) - orden.indexOf(b)))
                 .map(k => [k, g[k]]);
